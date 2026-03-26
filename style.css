@@ -1,0 +1,43 @@
+/* Estilos personalizados para uma interface clara e amigável */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #212529;
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+/* Ajustes para DataTables em tema claro */
+table.dataTable tbody tr:nth-child(even) {
+  background-color: #fbfbfb;
+}
+
+table.dataTable tbody tr:nth-child(odd) {
+  background-color: #f0f0f0;
+}
+
+table.dataTable thead {
+  background-color: #e9ecef;
+  color: #343a40;
+}
+
+table.dataTable tfoot th {
+  background-color: #e9ecef;
+  font-weight: bold;
+}
+
+/* Ajusta inputs de filtro dentro do cabeçalho duplicado */
+.filters input[type="text"], .filters select {
+  width: 100%;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid #ced4da;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+}
+
+.filters input[type="text"]::placeholder {
+  color: #6c757d;
+}
